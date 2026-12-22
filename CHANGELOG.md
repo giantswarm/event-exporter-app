@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Update architect to v10.21.0 and move the ATS tests from `pipenv` to `uv` (`tests/ats/pyproject.toml` and `uv.lock`), as app-test-suite 1.x needs them. The tests no longer wait for an App CR, as app-test-suite 1.x installs the chart as a plain Helm release.
+
 ### Fixed
 
 - The `helm.sh/chart` label is valid for long chart versions: the 63-character cut trims the whole trailing run of `-`, `.` and `_`.
